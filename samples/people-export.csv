@@ -1,0 +1,9 @@
+Staff ID,Full Name,Work Email,Department,Designation,Date of Joining,Status
+EMP-001,  Maya   Kapoor  ,MAYA.KAPOOR@example.com,Engineering,Frontend Engineer,2023-01-16,Active
+EMP-002,Arjun Mehta,arjun.mehta@example.com,Finance,Finance Analyst,14/02/2023,Active
+EMP-003,Zoe Chen,zoe.chen@example.com,Product,Product Designer,03/04/2024,Active
+EMP-004,Noah Williams,noah.williams@example.com,People,People Partner,2022-08-22,Active
+EMP-005,Aisha Khan,,Engineering,Backend Engineer,2024-05-20,Active
+EMP-006,Oliver Smith,oliver.smith@example.com,Operations,Operations Lead,2021-09-13,On Leave
+EMP-007,Priya Nair,priya.nair@example.com,Finance,Accountant,2023-11-06,Active
+EMP-008,Leo Martin,leo.martin@example.com,Sales,Account Executive,2024-02-19,Inactive

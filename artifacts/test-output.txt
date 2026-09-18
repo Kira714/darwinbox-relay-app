@@ -1,0 +1,26 @@
+> relay-migration-agent@1.0.0 test
+> tsx --test tests/*.test.ts
+
+✔ dates: only unique valid interpretations are normalized; invalid calendar values are rejected (2.248454ms)
+✔ sample exports reconcile safely with exactly three contextual data reviews (20.073328ms)
+✔ unknown mappings are reviewed before interpreting records; competing columns cannot overwrite a target (1.616777ms)
+✔ identity collisions never silently merge different IDs or same names (1.172587ms)
+✔ missing IDs stay separate; corrected IDs are checked for collision (1.542038ms)
+✔ excluding a record clears all its issues while other employees remain blocked (1.377728ms)
+✔ CSV parsing handles quoting, BOM and rejects repeated/blank headers and uneven records (2.262946ms)
+✔ XLSX sheets retain numeric IDs, true dates and Unicode; formulas are refused (72.026202ms)
+✔ CSV provenance retains physical start lines across blanks and multiline quoted cells (0.684956ms)
+✔ excluding a conflicted duplicate keeps its lineage consolidated (0.987096ms)
+✔ end-to-end: safe review, per-record HTTP failures, idempotent retry, audit and rollback (534.431876ms)
+✔ later writes are preserved; rolling back newer run restores prior target state and enables older rollback (2371.052601ms)
+✔ untrusted API requests reject unknown fields, missing runs and cross-origin mutations (22.407351ms)
+✔ SQLite snapshots/audit survive restart; in-flight work is recovered visibly (3.439426ms)
+✔ lost write responses reuse the original receipt; rollback includes uncertain failed writes (137.700671ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3871.210813

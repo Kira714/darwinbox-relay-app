@@ -1,0 +1,485 @@
+{
+  "id": "ea5af693-9437-47d1-bb98-2617b80c87cc",
+  "name": "semantic-headers · Migration",
+  "createdAt": "2026-09-18T02:34:49.298Z",
+  "updatedAt": "2026-09-18T02:34:50.676Z",
+  "status": "completed",
+  "sources": [
+    {
+      "id": "d104c4bd-53e0-4be2-bf1f-21dc51082536",
+      "name": "semantic-headers.csv",
+      "headers": [
+        "Personnel Code",
+        "Legal Name",
+        "Business Email",
+        "Organizational division",
+        "Position held",
+        "Commencement date",
+        "Employment Status"
+      ],
+      "rows": [
+        {
+          "line": 2,
+          "values": {
+            "Personnel Code": "EMP-020",
+            "Legal Name": "Iris Patel",
+            "Business Email": "iris.patel@example.com",
+            "Organizational division": "Engineering",
+            "Position held": "Software Engineer",
+            "Commencement date": "2024-02-20",
+            "Employment Status": "active"
+          }
+        }
+      ]
+    }
+  ],
+  "mappings": [
+    {
+      "id": "d104c4bd-53e0-4be2-bf1f-21dc51082536:Personnel Code",
+      "sourceId": "d104c4bd-53e0-4be2-bf1f-21dc51082536",
+      "column": "Personnel Code",
+      "target": "employee_id",
+      "method": "alias",
+      "reason": "Recognized unambiguous employee-schema alias.",
+      "candidates": []
+    },
+    {
+      "id": "d104c4bd-53e0-4be2-bf1f-21dc51082536:Legal Name",
+      "sourceId": "d104c4bd-53e0-4be2-bf1f-21dc51082536",
+      "column": "Legal Name",
+      "target": "full_name",
+      "method": "alias",
+      "reason": "Recognized unambiguous employee-schema alias.",
+      "candidates": []
+    },
+    {
+      "id": "d104c4bd-53e0-4be2-bf1f-21dc51082536:Business Email",
+      "sourceId": "d104c4bd-53e0-4be2-bf1f-21dc51082536",
+      "column": "Business Email",
+      "target": "email",
+      "method": "alias",
+      "reason": "Recognized unambiguous employee-schema alias.",
+      "candidates": []
+    },
+    {
+      "id": "d104c4bd-53e0-4be2-bf1f-21dc51082536:Organizational division",
+      "sourceId": "d104c4bd-53e0-4be2-bf1f-21dc51082536",
+      "column": "Organizational division",
+      "target": "department",
+      "method": "human",
+      "reason": "Explicit mapping decision by the consultant.",
+      "candidates": [
+        {
+          "field": "department",
+          "score": 0.632
+        },
+        {
+          "field": "job_title",
+          "score": 0.284
+        },
+        {
+          "field": "employee_id",
+          "score": 0.25
+        },
+        {
+          "field": "email",
+          "score": 0.227
+        },
+        {
+          "field": "employment_status",
+          "score": 0.213
+        },
+        {
+          "field": "full_name",
+          "score": 0.186
+        },
+        {
+          "field": "start_date",
+          "score": 0.141
+        }
+      ]
+    },
+    {
+      "id": "d104c4bd-53e0-4be2-bf1f-21dc51082536:Position held",
+      "sourceId": "d104c4bd-53e0-4be2-bf1f-21dc51082536",
+      "column": "Position held",
+      "target": "job_title",
+      "method": "human",
+      "reason": "Explicit mapping decision by the consultant.",
+      "candidates": [
+        {
+          "field": "job_title",
+          "score": 0.402
+        },
+        {
+          "field": "employment_status",
+          "score": 0.282
+        },
+        {
+          "field": "department",
+          "score": 0.206
+        },
+        {
+          "field": "employee_id",
+          "score": 0.201
+        },
+        {
+          "field": "full_name",
+          "score": 0.175
+        },
+        {
+          "field": "start_date",
+          "score": 0.14
+        },
+        {
+          "field": "email",
+          "score": 0.099
+        }
+      ]
+    },
+    {
+      "id": "d104c4bd-53e0-4be2-bf1f-21dc51082536:Commencement date",
+      "sourceId": "d104c4bd-53e0-4be2-bf1f-21dc51082536",
+      "column": "Commencement date",
+      "target": "start_date",
+      "method": "human",
+      "reason": "Explicit mapping decision by the consultant.",
+      "candidates": [
+        {
+          "field": "start_date",
+          "score": 0.687
+        },
+        {
+          "field": "full_name",
+          "score": 0.201
+        },
+        {
+          "field": "employee_id",
+          "score": 0.178
+        },
+        {
+          "field": "employment_status",
+          "score": 0.167
+        },
+        {
+          "field": "job_title",
+          "score": 0.12
+        },
+        {
+          "field": "email",
+          "score": 0.092
+        },
+        {
+          "field": "department",
+          "score": 0.075
+        }
+      ]
+    },
+    {
+      "id": "d104c4bd-53e0-4be2-bf1f-21dc51082536:Employment Status",
+      "sourceId": "d104c4bd-53e0-4be2-bf1f-21dc51082536",
+      "column": "Employment Status",
+      "target": "employment_status",
+      "method": "alias",
+      "reason": "Recognized unambiguous employee-schema alias.",
+      "candidates": []
+    }
+  ],
+  "records": [
+    {
+      "id": "d104c4bd-53e0-4be2-bf1f-21dc51082536:2",
+      "data": {
+        "employee_id": "EMP-020",
+        "full_name": "Iris Patel",
+        "email": "iris.patel@example.com",
+        "department": "Engineering",
+        "job_title": "Software Engineer",
+        "start_date": "2024-02-20",
+        "employment_status": "active"
+      },
+      "lineage": [
+        {
+          "sourceId": "d104c4bd-53e0-4be2-bf1f-21dc51082536",
+          "source": "semantic-headers.csv",
+          "line": 2,
+          "raw": {
+            "Personnel Code": "EMP-020",
+            "Legal Name": "Iris Patel",
+            "Business Email": "iris.patel@example.com",
+            "Organizational division": "Engineering",
+            "Position held": "Software Engineer",
+            "Commencement date": "2024-02-20",
+            "Employment Status": "active"
+          }
+        }
+      ],
+      "state": "delivered",
+      "attempts": 1
+    }
+  ],
+  "cases": [],
+  "decisions": {
+    "mapping:d104c4bd-53e0-4be2-bf1f-21dc51082536:Organizational division": {
+      "action": "correct",
+      "value": "department",
+      "at": "2026-09-18T02:34:49.893Z"
+    },
+    "mapping:d104c4bd-53e0-4be2-bf1f-21dc51082536:Position held": {
+      "action": "correct",
+      "value": "job_title",
+      "at": "2026-09-18T02:34:50.275Z"
+    },
+    "mapping:d104c4bd-53e0-4be2-bf1f-21dc51082536:Commencement date": {
+      "action": "correct",
+      "value": "start_date",
+      "at": "2026-09-18T02:34:50.658Z"
+    }
+  },
+  "excludedSources": [],
+  "events": [
+    {
+      "id": "723bdd1b-7d96-4573-9af3-79fdfbc59bf6",
+      "at": "2026-09-18T02:34:49.298Z",
+      "kind": "agent",
+      "title": "Source files received",
+      "detail": "1 sources · 1 rows. Original values and row numbers retained."
+    },
+    {
+      "id": "map:ea5af693-9437-47d1-bb98-2617b80c87cc:d104c4bd-53e0-4be2-bf1f-21dc51082536:Personnel Code",
+      "at": "2026-09-18T02:34:49.304Z",
+      "kind": "agent",
+      "title": "Column mapped",
+      "detail": "semantic-headers.csv: “Personnel Code” → employee_id. Recognized unambiguous employee-schema alias.",
+      "after": {
+        "target": "employee_id",
+        "candidates": []
+      }
+    },
+    {
+      "id": "map:ea5af693-9437-47d1-bb98-2617b80c87cc:d104c4bd-53e0-4be2-bf1f-21dc51082536:Legal Name",
+      "at": "2026-09-18T02:34:49.304Z",
+      "kind": "agent",
+      "title": "Column mapped",
+      "detail": "semantic-headers.csv: “Legal Name” → full_name. Recognized unambiguous employee-schema alias.",
+      "after": {
+        "target": "full_name",
+        "candidates": []
+      }
+    },
+    {
+      "id": "map:ea5af693-9437-47d1-bb98-2617b80c87cc:d104c4bd-53e0-4be2-bf1f-21dc51082536:Business Email",
+      "at": "2026-09-18T02:34:49.304Z",
+      "kind": "agent",
+      "title": "Column mapped",
+      "detail": "semantic-headers.csv: “Business Email” → email. Recognized unambiguous employee-schema alias.",
+      "after": {
+        "target": "email",
+        "candidates": []
+      }
+    },
+    {
+      "id": "map:ea5af693-9437-47d1-bb98-2617b80c87cc:d104c4bd-53e0-4be2-bf1f-21dc51082536:Organizational division",
+      "at": "2026-09-18T02:34:49.308Z",
+      "kind": "agent",
+      "title": "Mapping needs context",
+      "detail": "semantic-headers.csv: “Organizational division” is awaiting review. No proven alias or sufficient semantic and value-shape evidence. Consultant decision required.",
+      "after": {
+        "target": null,
+        "candidates": [
+          {
+            "field": "department",
+            "score": 0.632
+          },
+          {
+            "field": "job_title",
+            "score": 0.284
+          },
+          {
+            "field": "employee_id",
+            "score": 0.25
+          },
+          {
+            "field": "email",
+            "score": 0.227
+          },
+          {
+            "field": "employment_status",
+            "score": 0.213
+          },
+          {
+            "field": "full_name",
+            "score": 0.186
+          },
+          {
+            "field": "start_date",
+            "score": 0.141
+          }
+        ]
+      }
+    },
+    {
+      "id": "map:ea5af693-9437-47d1-bb98-2617b80c87cc:d104c4bd-53e0-4be2-bf1f-21dc51082536:Position held",
+      "at": "2026-09-18T02:34:49.311Z",
+      "kind": "agent",
+      "title": "Mapping needs context",
+      "detail": "semantic-headers.csv: “Position held” is awaiting review. No proven alias or sufficient semantic and value-shape evidence. Consultant decision required.",
+      "after": {
+        "target": null,
+        "candidates": [
+          {
+            "field": "job_title",
+            "score": 0.402
+          },
+          {
+            "field": "employment_status",
+            "score": 0.282
+          },
+          {
+            "field": "department",
+            "score": 0.206
+          },
+          {
+            "field": "employee_id",
+            "score": 0.201
+          },
+          {
+            "field": "full_name",
+            "score": 0.175
+          },
+          {
+            "field": "start_date",
+            "score": 0.14
+          },
+          {
+            "field": "email",
+            "score": 0.099
+          }
+        ]
+      }
+    },
+    {
+      "id": "map:ea5af693-9437-47d1-bb98-2617b80c87cc:d104c4bd-53e0-4be2-bf1f-21dc51082536:Commencement date",
+      "at": "2026-09-18T02:34:49.313Z",
+      "kind": "agent",
+      "title": "Mapping needs context",
+      "detail": "semantic-headers.csv: “Commencement date” is awaiting review. No proven alias or sufficient semantic and value-shape evidence. Consultant decision required.",
+      "after": {
+        "target": null,
+        "candidates": [
+          {
+            "field": "start_date",
+            "score": 0.687
+          },
+          {
+            "field": "full_name",
+            "score": 0.201
+          },
+          {
+            "field": "employee_id",
+            "score": 0.178
+          },
+          {
+            "field": "employment_status",
+            "score": 0.167
+          },
+          {
+            "field": "job_title",
+            "score": 0.12
+          },
+          {
+            "field": "email",
+            "score": 0.092
+          },
+          {
+            "field": "department",
+            "score": 0.075
+          }
+        ]
+      }
+    },
+    {
+      "id": "map:ea5af693-9437-47d1-bb98-2617b80c87cc:d104c4bd-53e0-4be2-bf1f-21dc51082536:Employment Status",
+      "at": "2026-09-18T02:34:49.313Z",
+      "kind": "agent",
+      "title": "Column mapped",
+      "detail": "semantic-headers.csv: “Employment Status” → employment_status. Recognized unambiguous employee-schema alias.",
+      "after": {
+        "target": "employment_status",
+        "candidates": []
+      }
+    },
+    {
+      "id": "7d68f317-8df5-438c-a0d6-e5db4aa00dd8",
+      "at": "2026-09-18T02:34:49.316Z",
+      "kind": "agent",
+      "title": "Waiting for your context",
+      "detail": "3 cases need a human decision. Safe changes are already applied. Delivery is paused."
+    },
+    {
+      "id": "decision:ea5af693-9437-47d1-bb98-2617b80c87cc:mapping:d104c4bd-53e0-4be2-bf1f-21dc51082536:Organizational division:4572e670-89bf-4aba-9b44-5da46cb0b838",
+      "at": "2026-09-18T02:34:49.893Z",
+      "kind": "human",
+      "title": "Review decision applied",
+      "detail": "Where does “Organizational division” belong?. Consultant selected “department”.",
+      "before": "Organizational division",
+      "after": {
+        "action": "correct",
+        "value": "department",
+        "at": "2026-09-18T02:34:49.893Z"
+      }
+    },
+    {
+      "id": "decision:ea5af693-9437-47d1-bb98-2617b80c87cc:mapping:d104c4bd-53e0-4be2-bf1f-21dc51082536:Position held:384db4d9-16a0-42de-ac1a-c22af097df97",
+      "at": "2026-09-18T02:34:50.275Z",
+      "kind": "human",
+      "title": "Review decision applied",
+      "detail": "Where does “Position held” belong?. Consultant selected “job_title”.",
+      "before": "Position held",
+      "after": {
+        "action": "correct",
+        "value": "job_title",
+        "at": "2026-09-18T02:34:50.275Z"
+      }
+    },
+    {
+      "id": "decision:ea5af693-9437-47d1-bb98-2617b80c87cc:mapping:d104c4bd-53e0-4be2-bf1f-21dc51082536:Commencement date:adddedac-e699-47d7-a3ae-e6a3b132c879",
+      "at": "2026-09-18T02:34:50.658Z",
+      "kind": "human",
+      "title": "Review decision applied",
+      "detail": "Where does “Commencement date” belong?. Consultant selected “start_date”.",
+      "before": "Commencement date",
+      "after": {
+        "action": "correct",
+        "value": "start_date",
+        "at": "2026-09-18T02:34:50.658Z"
+      }
+    },
+    {
+      "id": "c09b572f-56ed-42b7-9c2a-f73196ff9ce3",
+      "at": "2026-09-18T02:34:50.673Z",
+      "kind": "integration",
+      "title": "Employee delivered",
+      "detail": "Iris Patel → mock target. Attempt 1; idempotent write receipt saved.",
+      "recordId": "d104c4bd-53e0-4be2-bf1f-21dc51082536:2",
+      "before": null,
+      "after": {
+        "employee_id": "EMP-020",
+        "full_name": "Iris Patel",
+        "email": "iris.patel@example.com",
+        "department": "Engineering",
+        "job_title": "Software Engineer",
+        "start_date": "2024-02-20",
+        "employment_status": "active"
+      }
+    },
+    {
+      "id": "f9c8ebc9-95e4-4d24-b1ab-9b469bc34160",
+      "at": "2026-09-18T02:34:50.676Z",
+      "kind": "agent",
+      "title": "Migration complete",
+      "detail": "1 delivered; 0 failed; 0 excluded."
+    }
+  ],
+  "modelMode": "Local MiniLM + policy rules",
+  "demo": false
+}

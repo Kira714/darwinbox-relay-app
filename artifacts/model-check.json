@@ -1,0 +1,37 @@
+{
+  "modelState": {
+    "status": "ready",
+    "model": "Xenova/all-MiniLM-L6-v2",
+    "detail": "Local MiniLM encoder ready · q8 · column names only"
+  },
+  "candidates": [
+    {
+      "field": "department",
+      "score": 0.632
+    },
+    {
+      "field": "job_title",
+      "score": 0.284
+    },
+    {
+      "field": "employee_id",
+      "score": 0.25
+    },
+    {
+      "field": "email",
+      "score": 0.227
+    },
+    {
+      "field": "employment_status",
+      "score": 0.213
+    },
+    {
+      "field": "full_name",
+      "score": 0.186
+    },
+    {
+      "field": "start_date",
+      "score": 0.141
+    }
+  ]
+}

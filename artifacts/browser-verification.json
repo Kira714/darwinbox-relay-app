@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "at": "2026-09-18T02:34:51.149Z",
+  "demoId": "bae46298-40c0-4d84-9ea5-544d7aa18166",
+  "checks": [
+    "desktop demo",
+    "date resolution",
+    "conflict resolution",
+    "required-field correction",
+    "automatic delivery",
+    "retry",
+    "lineage modal",
+    "audit download",
+    "rollback",
+    "390px mobile upload and review",
+    "no page errors",
+    "real local model mapping and consultant resolution"
+  ],
+  "pageErrors": []
+}

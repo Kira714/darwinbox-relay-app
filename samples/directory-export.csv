@@ -1,0 +1,7 @@
+employee_id,Employee Name,Email Address,Team,Job Title,Hire Date,Employment Status
+EMP-001,Maya Kapoor,maya.kapoor@example.com,Engineering,Frontend Engineer,2023-01-16,active
+EMP-004,Noah Williams,noah.williams@example.com,Operations,People Partner,2022-08-22,active
+EMP-009,Sofia Garcia,sofia.garcia@example.com,Marketing,Brand Strategist,18/06/2024,active
+EMP-010,Ethan Brown,ethan.brown@example.com,Engineering,Platform Engineer,2024-01-08,active
+EMP-011,Amara Okafor,amara.okafor@example.com,Product,Product Manager,2023-07-10,active
+EMP-012,Kai Tan,kai.tan@example.com,Customer Success,Customer Success Manager,2024-03-25,active

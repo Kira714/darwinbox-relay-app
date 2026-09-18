@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://relay.local/schemas/employee.json",
+  "title": "Employee",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["employee_id", "full_name", "email"],
+  "properties": {
+    "employee_id": {"type": "string", "minLength": 1, "maxLength": 64, "description": "Unique employee identifier; Unicode letters, digits, underscores and hyphens only. Validated by the server."},
+    "full_name": {"type": "string", "minLength": 2, "maxLength": 160},
+    "email": {"type": "string", "format": "email", "maxLength": 254, "description": "Unique across employees; normalized to lowercase."},
+    "department": {"type": "string", "maxLength": 120},
+    "job_title": {"type": "string", "maxLength": 120},
+    "start_date": {"type": "string", "format": "date", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "A real calendar date, year 1900–2100 inclusive."},
+    "employment_status": {"type": "string", "enum": ["active", "inactive", "on_leave"]}
+  }
+}

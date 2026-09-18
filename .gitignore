@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.data/
+.cache/
+.env
+*.log
+test-results/
+playwright-report/
+artifacts/raw-video/
